@@ -1,0 +1,22 @@
+# Data and generated outputs: too large for GitHub, rebuilt by running the notebooks
+data/
+outputs/
+
+# Local copies and documents that are not part of the code
+backup/
+*.pptx
+*.pdf
+
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+
+# Spark local files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
